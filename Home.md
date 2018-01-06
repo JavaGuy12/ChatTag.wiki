@@ -1,4 +1,4 @@
-### ChatTag
+# ChatTag
 
 Welcome to the **ChatTag** Wiki! here, there is information about **ChatTag**.
 
